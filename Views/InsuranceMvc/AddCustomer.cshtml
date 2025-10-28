@@ -1,0 +1,61 @@
+@model InsuranceProductManager2.Models.Customer
+
+<h2>顧客登録</h2>
+
+<form asp-controller="InsuranceMvc" asp-action="AddCustomer" method="post">
+    <div>
+        <label asp-for="FullName">氏名</label>
+        <input asp-for="FullName" class="form-control" />
+        <span asp-validation-for="FullName" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="FullNameKana">氏名（カナ）</label>
+        <input asp-for="FullNameKana" class="form-control" />
+        <span asp-validation-for="FullNameKana" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="BirthDate">生年月日</label>
+        <input asp-for="BirthDate" type="date" class="form-control" value="@DateTime.Today.ToString("yyyy-MM-dd")" />
+        <span asp-validation-for="BirthDate" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="Gender">性別</label>
+        <select asp-for="Gender" class="form-control">
+            <option value="">選択してください</option>
+            <option value="男性">男性</option>
+            <option value="女性">女性</option>
+        </select>
+        <span asp-validation-for="Gender" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="PostalCode">郵便番号</label>
+        <input asp-for="PostalCode" class="form-control" placeholder="例: 123-4567" />
+        <span asp-validation-for="PostalCode" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="Address">住所</label>
+        <input asp-for="Address" class="form-control" />
+        <span asp-validation-for="Address" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="PhoneNumber">電話番号</label>
+        <input asp-for="PhoneNumber" class="form-control" />
+        <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="Email">メールアドレス</label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="Occupation">職業</label>
+        <input asp-for="Occupation" class="form-control" />
+        <span asp-validation-for="Occupation" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-2">登録</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

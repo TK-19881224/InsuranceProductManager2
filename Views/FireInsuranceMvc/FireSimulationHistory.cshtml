@@ -1,0 +1,52 @@
+@model IEnumerable<InsuranceProductManager2.Models.FirePremiumCalculationResult>
+
+<h2>火災保険料計算履歴</h2>
+
+@if (Model != null && Model.Any())
+{
+  <table border="1" cellpadding="5">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>顧客ID</th>
+        <th>契約ID</th>
+        <th>補償額</th>
+        <th>年間保険料</th>
+        <th>基準率</th>
+        <th>物件係数</th>
+        <th>エリア係数</th>
+        <th>期間係数</th>
+        <th>開始日</th>
+        <th>終了日</th>
+        <th>計算日時</th>
+      </tr>
+    </thead>
+    <tbody>
+      @foreach (var result in Model)
+      {
+        <tr>
+          <td>@result.ResultId</td>
+          <td>@result.CustomerId</td>
+          <td>@result.PolicyId</td>
+          <td>@result.CoverageAmount</td>
+          <td>@result.AnnualPremium</td>
+          <td>@result.BaseRate</td>
+          <td>@result.PropertyFactor</td>
+          <td>@result.AreaFactor</td>
+          <td>@result.TermFactor</td>
+          <td>@result.StartDate.ToString("yyyy-MM-dd")</td>
+          <td>@result.EndDate.ToString("yyyy-MM-dd")</td>
+          <td>@result.CalculatedAt.ToString("yyyy-MM-dd HH:mm")</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+}
+else
+{
+  <p>火災保険料計算履歴はまだありません。</p>
+}
+
+<p>
+  <a asp-controller="FireInsuranceMvc" asp-action="SimulateFirePremium">シミュレーションへ戻る</a>
+</p>

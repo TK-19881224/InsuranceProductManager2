@@ -1,0 +1,51 @@
+@model IEnumerable<InsuranceProductManager2.Models.AutoPremiumCalculationResult>
+
+<h2>自動車保険料計算履歴</h2>
+
+@if (Model != null && Model.Any())
+{
+  <table border="1" cellpadding="5">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>顧客ID</th>
+        <th>契約ID</th>
+        <th>補償額</th>
+        <th>年間保険料</th>
+        <th>基準率</th>
+        <th>車種係数</th>
+        <th>年齢係数</th>
+        <th>事故係数</th>
+        <th>期間係数</th>
+        <th>開始日</th>
+        <th>終了日</th>
+        <th>計算日時</th>
+      </tr>
+    </thead>
+    <tbody>
+      @foreach (var r in Model)
+      {
+        <tr>
+          <td>@r.ResultId</td>
+          <td>@r.CustomerId</td>
+          <td>@r.CoverageAmount</td>
+          <td>@r.AnnualPremium</td>
+          <td>@r.BaseRate</td>
+          <td>@r.VehicleFactor</td>
+          <td>@r.DriverAgeFactor</td>
+          <td>@r.AccidentFactor</td>
+          <td>@r.TermFactor</td>
+          <td>@r.StartDate.ToString("yyyy-MM-dd")</td>
+          <td>@r.EndDate.ToString("yyyy-MM-dd")</td>
+          <td>@r.CalculatedAt.ToString("yyyy-MM-dd HH:mm")</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+}
+else
+{
+  <p>シミュレーション履歴はまだありません。</p>
+}
+
+<p><a asp-controller="AutoInsuranceMvc" asp-action="SimulateAutoPremium">シミュレーションへ戻る</a></p>

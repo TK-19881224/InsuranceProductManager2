@@ -1,0 +1,66 @@
+@model InsuranceProductManager2.Models.AutoInsurancePolicy
+
+@{
+  ViewData["Title"] = "自動車保険料シミュレーション";
+  var customers = ViewBag.Customers as List<InsuranceProductManager2.Models.Customer>;
+}
+
+<h2>自動車保険料シミュレーション</h2>
+
+<form asp-controller="AutoInsuranceMvc" asp-action="CalculatePremium" method="post">
+  <div>
+    <label>顧客</label>
+    <select asp-for="CustomerId" class="form-control">
+      <option value="">選択してください</option>
+      @foreach (var c in customers)
+      {
+        <option value="@c.CustomerId">@c.FullName (@c.GetAge()歳)</option>
+      }
+    </select>
+  </div>
+
+  <div>
+    <label asp-for="AutoModel">車種</label>
+    <select asp-for="AutoModel" class="form-control">
+      <option value="">選択してください</option>
+      <option value="軽自動車">軽自動車</option>
+      <option value="普通車">普通車</option>
+      <option value="高級車">高級車</option>
+    </select>
+  </div>
+
+  <div>
+    <label asp-for="AutoAge">車齢（年）</label>
+    <input asp-for="AutoAge" class="form-control" type="number" />
+  </div>
+
+  <div>
+    <label asp-for="UsageType">使用目的</label>
+    <select asp-for="UsageType" class="form-control">
+      <option>通勤</option>
+      <option>業務</option>
+      <option>レジャー</option>
+    </select>
+  </div>
+
+  <div>
+    <label asp-for="InsuredAmount">補償額（円）</label>
+    <input asp-for="InsuredAmount" class="form-control" />
+  </div>
+
+  <div>
+    <label asp-for="StartDate">契約開始日</label>
+    <input asp-for="StartDate" type="date" class="form-control" value="@DateTime.Today.ToString("yyyy-MM-dd")" />
+  </div>
+
+  <div>
+    <label asp-for="EndDate">契約終了日</label>
+    <input asp-for="EndDate" type="date" class="form-control" value="@DateTime.Today.ToString("yyyy-MM-dd")" />
+  </div>
+
+  <button type="submit" class="btn btn-primary mt-2">シミュレーション実行</button>
+</form>
+
+<p>
+  <a asp-controller="AutoInsuranceMvc" asp-action="AutoSimulationHistory">計算履歴を見る</a>
+</p>

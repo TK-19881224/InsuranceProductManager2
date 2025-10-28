@@ -1,0 +1,59 @@
+@model InsuranceProductManager2.Models.PremiumCalculationResult
+
+<h2>保険料計算結果</h2>
+
+@if (Model != null)
+{
+    <table border="1" cellpadding="5">
+        <tbody>
+            <tr>
+                <th>ID</th>
+                <td>@Model.ResultId</td>
+            </tr>
+            <tr>
+                <th>顧客ID</th>
+                <td>@Model.CustomerId</td>
+            </tr>
+            <tr>
+                <th>補償額</th>
+                <td>@Model.CoverageAmount</td>
+            </tr>
+            <tr>
+                <th>年額保険料</th>
+                <td>@Model.AnnualPremium</td>
+            </tr>
+            <tr>
+                <th>基準率</th>
+                <td>@Model.BaseRate</td>
+            </tr>
+            <tr>
+                <th>年齢係数</th>
+                <td>@Model.AgeFactor</td>
+            </tr>
+            <tr>
+                <th>性別係数</th>
+                <td>@Model.GenderFactor</td>
+            </tr>
+            <tr>
+                <th>期間係数</th>
+                <td>@Model.TermFactor</td>
+            </tr>
+            <tr>
+                <th>開始日</th>
+                <td>@Model.StartDate.ToString("yyyy-MM-dd")</td>
+            </tr>
+            <tr>
+                <th>終了日</th>
+                <td>@Model.EndDate.ToString("yyyy-MM-dd")</td>
+            </tr>
+            <tr>
+                <th>計算日時</th>
+                <td>@Model.CalculatedAt.ToString("yyyy-MM-dd HH:mm")</td>
+            </tr>
+        </tbody>
+    </table>
+}
+else
+{
+    <p>計算結果が見つかりません。</p>
+}

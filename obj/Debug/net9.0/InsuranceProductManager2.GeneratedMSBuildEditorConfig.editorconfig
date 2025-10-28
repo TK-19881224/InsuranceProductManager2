@@ -1,0 +1,101 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = InsuranceProductManager2
+build_property.RootNamespace = InsuranceProductManager2
+build_property.ProjectDir = /Users/kerumatomomitsu/InsuranceProductManager2/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/kerumatomomitsu/InsuranceProductManager2
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/AutoInsuranceMvc/AutoSimulationHistory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXV0b0luc3VyYW5jZU12Yy9BdXRvU2ltdWxhdGlvbkhpc3RvcnkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/AutoInsuranceMvc/SimulateAutoPremium.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXV0b0luc3VyYW5jZU12Yy9TaW11bGF0ZUF1dG9QcmVtaXVtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/AutoInsuranceMvc/SimulateAutoPremiumResult.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXV0b0luc3VyYW5jZU12Yy9TaW11bGF0ZUF1dG9QcmVtaXVtUmVzdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/FireInsuranceMvc/FireSimulationHistory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRmlyZUluc3VyYW5jZU12Yy9GaXJlU2ltdWxhdGlvbkhpc3RvcnkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/FireInsuranceMvc/SimulateFirePremium.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRmlyZUluc3VyYW5jZU12Yy9TaW11bGF0ZUZpcmVQcmVtaXVtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/FireInsuranceMvc/SimulateFirePremiumResult.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRmlyZUluc3VyYW5jZU12Yy9TaW11bGF0ZUZpcmVQcmVtaXVtUmVzdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/InsuranceMvc/AddCustomer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW5zdXJhbmNlTXZjL0FkZEN1c3RvbWVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/InsuranceMvc/CustomerList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW5zdXJhbmNlTXZjL0N1c3RvbWVyTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/LifeInsuranceMvc/SimulatePremium.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTGlmZUluc3VyYW5jZU12Yy9TaW11bGF0ZVByZW1pdW0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/LifeInsuranceMvc/SimulatePremiumResult.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTGlmZUluc3VyYW5jZU12Yy9TaW11bGF0ZVByZW1pdW1SZXN1bHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/LifeInsuranceMvc/SimulationHistory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTGlmZUluc3VyYW5jZU12Yy9TaW11bGF0aW9uSGlzdG9yeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/kerumatomomitsu/InsuranceProductManager2/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-n3h6nc32o9
